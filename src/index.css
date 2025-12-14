@@ -1,0 +1,42 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+font-family: 'Roboto', sans-serif;
+}
+header {
+height: 50px;
+display: flex;
+padding: 0 2rem;
+justify-content: center;
+align-items: center;
+border-bottom: 1px solid #c697c3;
+background: #fafafa;
+gap: 50px;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+  padding-top: 2rem;
+
+}
+h3{
+  margin-bottom: 1rem;
+}
+section ul {
+  list-style: none;
+}
+section ul li {
+  border: 1px #c697c3;
+  border-radius: 5px;
+  padding: 1rem;
+}
+.contenr, 
+p {
+  padding: 1rem 0;
+}
